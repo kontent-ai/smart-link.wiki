@@ -18,7 +18,7 @@ This is a brief step-by-step guide of things that should be done to release a ne
 2. Test that everything is OK and works as expected.
 3. Run `npm version [prerelease|prepatch|preminor|premajor] --preid=[alpha|beta|next|rc|etc.]`
 4. Push your changes to git and create a new PR.
-5. Publish the package using `npm publish --tag [alpha|beta|next|dev]`.
+5. Publish the package using `npm publish --tag next`.
 6. Merge your PR.
 
 ## Additional information
